@@ -23,7 +23,7 @@ while total <= quant:
 			cont = cont + 1
 		if cont >= 6:
 			break
-	jogos.append(lista[:])
+	jogos.append(sorted(lista))
 	lista.clear()
 	total = total + 1
 
